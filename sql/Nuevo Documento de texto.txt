@@ -1,0 +1,111 @@
+Creación de Base de Datos
+
+CREATE DATABASE AlkeWallet
+USE AlkeWallet
+
+Define y selecciona la base de datos del proyecto.
+
+
+
+Definición de Tablas (DDL)
+
+Se crean 3 tablas relacionadas:
+
+moneda
+usuario
+transaccion
+
+Relaciones:
+
+usuario.currency_id -> moneda.currency_id
+transaccion.sender_user_id -> usuario.user_id
+transaccion.receiver_user_id -> usuario.user_id
+
+Se utilizan:
+
+PRIMARY KEY
+FOREIGN KEY
+AUTO_INCREMENT
+UNIQUE (correo)
+DECIMAL(15,2) para montos
+Índices en sender_user_id y receiver_user_id para optimizar búsquedas
+
+
+Inserción de Datos
+
+Se insertan:
+
+ 3 monedas
+ 3 usuarios
+ 4 transacciones
+
+
+
+
+Consultas por Tabla (requisito “consulta web”)
+
+Se implementa al menos una consulta relevante por cada tabla:
+
+moneda
+
+sql
+SELECT m.currency_name, COUNT(u.user_id)
+FROM moneda m
+LEFT JOIN usuario u ON m.currency_id = u.currency_id
+GROUP BY m.currency_name;
+
+
+usuario
+
+sql
+SELECT u.nombre, u.saldo, m.currency_name
+FROM usuario u
+JOIN moneda m ON u.currency_id = m.currency_id;
+
+
+transaccion
+
+sql
+SELECT t.transaction_id, emisor.nombre, receptor.nombre, t.importe
+FROM transaccion t
+JOIN usuario emisor ON t.sender_user_id = emisor.user_id
+JOIN usuario receptor ON t.receiver_user_id = receptor.user_id;
+
+
+
+
+Traer todos los datos de un usuario con JOIN
+
+Se utiliza JOIN para obtener:
+
+Datos del usuario
+Moneda asociada
+Transacciones relacionadas
+
+
+
+Operaciones DML
+
+Incluye:
+
+UPDATE (modificación de correo)
+DELETE (eliminación de transacción)
+INSERT posterior
+START TRANSACTION, COMMIT y ROLLBACK para control transaccional
+Actualización de saldo dentro de una transacción controlada
+
+
+
+Normalización
+
+El modelo cumple 3FN:
+
+No hay campos multivaluados (1FN)
+No hay dependencias parciales (2FN)
+No hay dependencias transitivas (3FN)
+No existe redundancia entre usuario y moneda
+
+No es necesario mayor nivel de normalización.
+
+
+

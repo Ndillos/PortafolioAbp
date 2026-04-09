@@ -1,0 +1,39 @@
+[
+    {
+        "id": 1,
+        "nombre": "Raffaella Carra",
+        "email": "rlella@mail.com",
+        "telefono": "0303456",
+        "tipo": "Regular"
+    },
+    {
+        "id": 2,
+        "nombre": "Luis Soto",
+        "email": "luis@mail.com",
+        "telefono": "87654321",
+        "tipo": "Premium"
+    },
+    {
+        "id": 3,
+        "nombre": "Bulma Hakase",
+        "email": "pikaingeniera@mail.com",
+        "telefono": "11223344",
+        "tipo": "Corporativo",
+        "empresa": "CapsuleCorp"
+    },
+    {
+        "id": 4,
+        "nombre": "Avatar Ang",
+        "email": "pelao@caezaeflecha.es",
+        "telefono": "55667788",
+        "tipo": "Regular"
+    },
+    {
+        "id": 5,
+        "nombre": "Hombre Duff",
+        "email": "duffman@duff.com",
+        "telefono": "123123123",
+        "tipo": "Corporativo",
+        "empresa": "duff"
+    }
+]

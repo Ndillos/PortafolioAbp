@@ -1,0 +1,20 @@
+2026-02-12 20:03:15 - Cliente creado - ID:6 - Email:adasd@asdasd.cl - Tipo:Regular
+2026-02-12 20:03:47 - Cliente editado - ID:6
+2026-02-12 20:03:53 - Cliente eliminado - ID:6
+2026-02-12 21:22:44 - Cliente creado - ID:6 - Email:qweasd@qwe.asd - Tipo:Regular
+2026-02-12 21:23:56 - Cliente editado - ID:6
+2026-02-12 21:45:01 - Cliente creado - ID:5 - Email:duffman@duff.com - Tipo:Corporativo
+2026-02-12 21:45:46 - Cliente creado - ID:6 - Email:asd@asd.asd - Tipo:Regular
+2026-02-12 21:52:10 - Cliente creado - ID:7 - Email:qwe@qwe.qwe - Tipo:Regular
+2026-02-12 21:52:34 - Cliente editado - ID:6
+2026-02-12 21:53:18 - Cliente editado - ID:7
+2026-02-12 21:58:18 - Cliente editado - ID:7
+2026-02-12 21:59:58 - Cliente editado - ID:7
+2026-02-12 22:04:39 - Cliente editado - ID:7
+2026-02-12 22:05:26 - Cliente editado - ID:7
+2026-02-12 22:46:51 - Cliente eliminado - ID:7
+2026-02-12 22:47:01 - Cliente eliminado - ID:6
+2026-02-12 22:48:30 - Cliente creado - ID:6 - Email:pelao@caezaeflecha.es - Tipo:Regular
+2026-02-12 22:58:25 - Cliente eliminado - ID:6
+2026-02-12 22:58:57 - Cliente creado - ID:6 - Email:pelao@caezaeflecha.es - Tipo:Regular
+2026-02-12 23:00:34 - Cliente eliminado - ID:6
